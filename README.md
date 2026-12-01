@@ -191,4 +191,4 @@ El nombre, el subtítulo y las iniciales del logo están en `ui/Tema.java`, en l
 
 ## Autores
 
-Proyecto desarrollado por _[integrantes]_ para el curso _[curso]_, _[universidad]_, _[año]_.
+Proyecto desarrollado por _[DAVID , RONALD]_ para el curso _[POO]_, _[UTP]_, _[2026]_.

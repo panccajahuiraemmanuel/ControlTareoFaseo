@@ -9,12 +9,10 @@
 
 | | |
 |---|---|
-| **Universidad** | _[Nombre de la universidad]_ |
-| **Facultad / Escuela** | _[Facultad o escuela profesional]_ |
-| **Curso** | _[Nombre del curso]_ |
-| **Docente** | _[Nombre del docente]_ |
-| **Ciclo / Semestre** | _[Ej. 2026-II]_ |
-| **Integrantes** | _[Apellidos y nombres 1]_<br>_[Apellidos y nombres 2]_<br>_[Apellidos y nombres 3]_ |
+| **Universidad** | _[UTP - UNIVERSIDAD TECNOLOGICA DEL PERU]_ |
+| **Facultad / Escuela** | _[FACULTAD DE INGENIERIA DE SISTEMAS]_ |
+| **Curso** | _[POO]_ |
+
 
 ---
 
